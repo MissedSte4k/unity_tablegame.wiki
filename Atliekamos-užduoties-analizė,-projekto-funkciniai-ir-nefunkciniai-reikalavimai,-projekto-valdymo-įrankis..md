@@ -1,4 +1,4 @@
-**Projekto tikslas: **
+**Projekto tikslas:**
 
 Sukurti pirmo asmens hack-and-slash tipo žaidimą įgyvendinant „mažų žmogeliukų kovos ant stalo“ idėją, aprašytą L0 dokumente.
 
