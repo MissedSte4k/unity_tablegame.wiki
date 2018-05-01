@@ -5,10 +5,15 @@ Sukurti pirmo asmens hack-and-slash tipo žaidimą įgyvendinant „mažų žmog
 **Užduoties analizė:**
 
 Žaidimo kūrimui pasirinktas Unity variklis ir kūrimo aplinka. Žaidimo veikėjų modeliavimui pasirinktas 3ds Max įrankis. Žaidimo įgyvendinimui pasirinkta C# programavimo kalba. Žaidimo struktūra atitinka įprastines Unity projektų struktūras, t.y. žaidimą sudarys scenos, su jose esančiais objektais, daugiausia generuojamais iš vadinamųjų „assets“ rinkinio. Pradiniame etape žaidimas vystomas tokiomis kryptimis:
+
 •	veikėjų klasių modeliavimas bei animacijos;
+
 •	veikėjo funkcionalumas;
+
 •	žemėlapio modeliavimas ir funkcionalumas;
+
 •	vartotojo aplinka;
+
 •	tinklo galimybės;
 
 **Projekto funkciniai ir nefunkciniai reikalavimai:**
