@@ -1,3 +1,3 @@
 Small Scale Conflict Wiki
 
-L0 turinys
+[Projekto rolės ir idėja (L0 turinys)](Projekto rolės ir idėja (L0 turinys))
