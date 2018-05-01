@@ -22,7 +22,7 @@ Kuriamas žaidimas turi turėti:
 •	galimybę pasirinkti žemėlapį ir klasę;
 •	vartotojui priimtinus skirtingus klasių modelius;
 
-**Projekto valdymo įrankis: **
+**Projekto valdymo įrankis:**
 
 https://easybacklog.com/accounts/25080/backlogs/274656
 Saugumo bei privatumo sumetimais, prisijungimo duomenys neatskleidžiami. Šiuo klausimu kreiptis į bent kurį LISA komandos narį. 
