@@ -1,8 +1,11 @@
 **Rolės:**
 
 Simas Paškauskas: Map Designer, Sound Designer, Programmer
+
 Lukas Gasiūnas: Network Designer, Programmer
+
 Ignas Lunys: Game and Character Designer, Programmer
+
 Aurimas Gečas: UI Designer, Programmer
 
 **Projekto idėja:**
